@@ -12,6 +12,20 @@ nav_order: 3
 <div class="row row-cols-1 row-cols-md-2 g-4 explainers">
   <div class="col">
     <div class="card h-100">
+      <a href="/assets/explainers/ai-web-text.html">
+        {% include figure.liquid loading="eager" path="assets/img/ai_web_text.png" class="card-img-top" alt="Share of crawlable web pages with AI-generated text, 2019 to 2026: raw detector flags versus the corrected estimate" %}
+      </a>
+      <div class="card-body">
+        <h3 class="card-title"><a href="/assets/explainers/ai-web-text.html">How Much of the Web Is Written with AI?</a></h3>
+        <p class="card-text">
+          How do you study a changing population when all you observe are predictions? Design the
+          sample, treat each classifier as a noisy instrument, and model both kinds of uncertainty.
+        </p>
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="card h-100">
       <a href="/assets/explainers/ipd.html">
         {% include figure.liquid loading="eager" path="assets/img/durer_rhino.png" class="card-img-top" alt="Dürer's rhinoceros" %}
       </a>
